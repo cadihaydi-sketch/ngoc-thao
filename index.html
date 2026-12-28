@@ -21,6 +21,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #1B2A49;outline-offset:3p
 @keyframes chay{to{transform:translateX(-50%)}}
 @media (max-width:760px){.menu{order:3;width:100%;justify-content:space-between}}
 @media (prefers-reduced-motion:reduce){.chay{animation:none!important}}
+.dau{position:sticky;top:0;z-index:20}section[id]{scroll-margin-top:84px}
+@media (max-width:760px){.dau{position:static}section[id]{scroll-margin-top:0}.qr{display:none}}
 [hidden]{display:none!important}
 img{max-width:100%}
 html{scroll-behavior:smooth}
@@ -30,18 +32,18 @@ html{scroll-behavior:smooth}
 <body>
 <div style="font-family: Roboto, Arial, sans-serif; color: #1B2A49; background: #FBF8F1; font-size: 17px; line-height: 1.55; overflow-x: clip">
 
-<header style="background: #FFFDF7; border-bottom: 1px solid #1B2A49">
+<header class="dau" style="background: #FFFDF7; border-bottom: 1px solid #1B2A49">
 <div style="max-width: 1240px; margin: 0 auto; padding: 14px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 36px">
 <a href="index.html" aria-current="page" style="margin-right: auto; text-decoration: none; display: flex; flex-direction: column">
 <span style="font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; font-size: 31px; line-height: 1.2; letter-spacing: -0.01em">Ngọc Thảo</span>
 <span lang="en" style="font-size: 14px; line-height: 1.3; color: #4A5470">English Teacher</span>
 </a>
 <nav class="menu" aria-label="Menu chính" style="display: flex; gap: clamp(8px, 2.4vw, 32px); font-size: clamp(15px, 1.3vw, 16px); font-weight: 500">
-<a href="khoa-hoc.html" style="text-decoration: none; padding: 12px 0">Khoá học</a>
-<a href="tai-lieu.html" style="text-decoration: none; padding: 12px 0">Tài liệu</a>
-<a href="do-dung.html" style="text-decoration: none; padding: 12px 0">Đồ dùng</a>
-<a href="hanh-trinh.html" style="text-decoration: none; padding: 12px 0">Hành trình</a>
-<a href="ho-so.html" style="text-decoration: none; padding: 12px 0">Hồ sơ</a>
+<a href="#ve-minh" style="text-decoration: none; padding: 12px 0">Về mình</a>
+<a href="#khoa-hoc" style="text-decoration: none; padding: 12px 0">Khoá học</a>
+<a href="#tai-lieu" style="text-decoration: none; padding: 12px 0">Tài liệu</a>
+<a href="#do-dung" style="text-decoration: none; padding: 12px 0">Đồ dùng</a>
+<a href="#hanh-trinh" style="text-decoration: none; padding: 12px 0">Hành trình</a>
 </nav>
 <a href="#lien-he" style="background: #1B2A49; color: #FBF8F1; border-radius: 99px; padding: 11px 24px; font-size: 16px; font-weight: 700; text-decoration: none">Đăng ký học</a>
 </div>
@@ -70,11 +72,44 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<section style="max-width: 1000px; margin: 0 auto; padding: 84px 24px 40px; box-sizing: border-box">
-<p style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; line-height: 1.18; letter-spacing: -0.01em; text-wrap: balance; font-size: clamp(30px, 4vw, 48px); line-height: 1.4; text-align: center">Mình dạy giao tiếp <svg aria-hidden="true" viewBox="0 0 114 114" width="66" height="66" style="vertical-align: -18px"><path d="M12 50C8 26 30 6 56 8s50 12 50 42-16 56-50 56S16 78 12 50z" fill="#CBD7E4"/><path d="M30 34c14-5 40-5 52 1 7 5 7 26 0 32-8 5-24 5-31 4L36 83l2-14c-7-1-12-4-13-10-2-9-1-20 5-25z" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M39 48c10-2 24-1 33 0M40 58c7-1 14-1 20 0" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg> cho người mất gốc, luyện thi TOEIC <svg aria-hidden="true" viewBox="0 0 114 114" width="66" height="66" style="vertical-align: -18px"><path d="M12 50C8 26 30 6 56 8s50 12 50 42-16 56-50 56S16 78 12 50z" fill="#EFE1B8"/><path d="M30 66c-4-26 10-38 27-38s31 12 27 38" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 62c8-3 13 0 13 5l1 13c0 6-10 6-13 1-3-6-4-14-1-19zM86 62c-8-3-13 0-13 5l-1 13c0 6 10 6 13 1 3-6 4-14 1-19z" fill="#FFFDF7" stroke="#1B2A49" stroke-width="3.4" stroke-linejoin="round"/></svg> và đang học thêm văn bằng 2 Ngôn ngữ Anh <svg aria-hidden="true" viewBox="0 0 114 114" width="66" height="66" style="vertical-align: -18px"><path d="M12 50C8 26 30 6 56 8s50 12 50 42-16 56-50 56S16 78 12 50z" fill="#C9A24B"/><path d="M57 40c-9-8-21-9-32-7l1 42c11-2 22 0 31 7 9-7 20-9 31-7l1-42c-11-2-23-1-32 7z" fill="#FFFDF7" stroke="#1B2A49" stroke-width="3.4" stroke-linejoin="round"/><path d="M57 40v41M34 46c5-1 10 0 14 2M34 57c5-1 10 0 14 2M66 48c4-2 9-3 14-2M66 59c4-2 9-3 14-2" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></p>
-<p style="margin: 22px 0 0; text-align: center"><a href="hanh-trinh.html" style="display: inline-block; padding: 8px 0; font-weight: 700; text-underline-offset: 6px; text-decoration-color: #C9A24B; text-decoration-thickness: 3px">Đọc hành trình học lại của mình</a> <a href="lo-trinh-mat-goc.html" style="display: inline-block; margin-left: 24px; padding: 8px 0; font-weight: 700; text-underline-offset: 6px; text-decoration-color: #C9A24B; text-decoration-thickness: 3px">Xem lộ trình cho người mất gốc</a></p>
+<section id="ve-minh" style="background: #C9A24B">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0 48px">
+<div style="flex: 1 1 540px; min-width: 0; padding: clamp(64px, 8vw, 104px) 0 clamp(20px, 6vw, 84px)">
+<h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(50px, 7.6vw, 98px); line-height: 1.12">Về mình</h2>
+<p style="margin: 14px 0 0; max-width: 560px; font-size: 19px">Mình là <strong>Ngọc Thảo</strong>, giáo viên tiếng Anh. Có bằng Kinh tế rồi, mình vẫn quay lại trường học Ngôn ngữ Anh.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 32px 36px; padding: 38px 0 26px">
+<div><h3 style="margin: 0 0 10px; padding-bottom: 8px; border-bottom: 2px solid #1B2A49; font-size: 18px; font-weight: 700">Kinh nghiệm</h3><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px"><li><strong style="display: block">Dạy TOEIC</strong>Từ tháng 6/2024, hơn 500 học viên</li><li><strong style="display: block">Trợ giảng giao tiếp</strong>2019–2022</li></ul></div>
+<div><h3 style="margin: 0 0 10px; padding-bottom: 8px; border-bottom: 2px solid #1B2A49; font-size: 18px; font-weight: 700">Mình dạy</h3><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px"><li><strong>Giao tiếp cho người mất gốc</strong></li><li><strong>Giao tiếp cho người đi làm</strong></li><li><strong>Luyện thi TOEIC</strong></li></ul></div>
+<div><h3 style="margin: 0 0 10px; padding-bottom: 8px; border-bottom: 2px solid #1B2A49; font-size: 18px; font-weight: 700">Bằng cấp</h3><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px"><li><strong style="display: block">TOEIC LR 905</strong>Listening 455, Reading 450</li><li><strong style="display: block">Chứng chỉ TESOL</strong>Điểm 9,1/10</li></ul></div>
+<div><h3 style="margin: 0 0 10px; padding-bottom: 8px; border-bottom: 2px solid #1B2A49; font-size: 18px; font-weight: 700">Đang học</h3><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px"><li><strong style="display: block">Văn bằng 2 Ngôn ngữ Anh</strong>Đại học Mở TP.HCM</li><li><strong style="display: block">Nghiên cứu khoa học</strong>Tại trường</li></ul></div>
+</div>
+<a href="ho-so.html" style="display: inline-block; padding: 8px 0; color: #1B2A49; font-size: 18px; font-weight: 700; text-underline-offset: 7px; text-decoration-color: #1B2A49; text-decoration-thickness: 3px">Xem hồ sơ đầy đủ</a>
+</div>
+<img loading="lazy" src="images/ngoc-thao.webp" alt="Thảo mặc sơ mi navy, cười và giơ hai tay ăn mừng" style="display: block; flex: 1 1 380px; min-width: 0; width: 100%; max-width: 560px; margin: 0 auto; height: auto">
+</div>
 </section>
-
+<section id="khoa-hoc">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) 24px; box-sizing: border-box; padding-bottom: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 40px; padding-bottom: clamp(30px, 4vw, 48px)">
+<div style="flex: 1 1 520px; min-width: 0"><h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(50px, 7.6vw, 98px); line-height: 1.12; color: #1B2A49">Khoá học</h2>
+<p style="margin: 14px 0 0; max-width: 560px; font-size: 19px; color: #1B2A49">Hai khoá giao tiếp, mỗi khoá 3 tháng. Học nhóm 3–5 bạn hoặc 1 kèm 1.</p></div>
+<a href="khoa-hoc.html" style="display: inline-block; padding: 8px 0; color: #1B2A49; font-size: 18px; font-weight: 700; text-underline-offset: 7px; text-decoration-color: #C9A24B; text-decoration-thickness: 3px">Xem chi tiết hai khoá</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 48px 40px">
+<article style="display: flex; flex-direction: column; gap: 12px"><img loading="lazy" src="images/khoa-xay-nen.jpg" alt="Thảo selfie trong phòng học" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 25%; border-radius: 22px">
+<h3 style="margin: 12px 0 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(32px, 3.4vw, 42px); line-height: 1.18">Xây nền tiếng Anh</h3>
+<p style="margin: 0"><strong>Hợp với bạn nếu:</strong> bạn quên gần hết, hoặc sợ phát âm sai.</p>
+<p style="margin: 0"><strong>Bạn sẽ học:</strong> phát âm theo bảng IPA, 3 thì cơ bản, tự giới thiệu bản thân.</p>
+<p style="margin: 6px 0 0; align-self: flex-start; background: #EFE1B8; border-radius: 12px; padding: 10px 16px; font-weight: 700">Thứ 2, 4, 6, từ 5:00 đến 6:30 sáng</p></article>
+<article style="display: flex; flex-direction: column; gap: 12px"><img loading="lazy" src="images/khoa-di-lam.jpg" alt="Thảo mặc vest ngồi giữa hai chậu hoa cúc vàng" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 30%; border-radius: 22px">
+<h3 style="margin: 12px 0 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(32px, 3.4vw, 42px); line-height: 1.18">Giao tiếp cho người đi làm</h3>
+<p style="margin: 0"><strong>Hợp với bạn nếu:</strong> bạn có nền rồi nhưng tới lúc cần nói lại bí.</p>
+<p style="margin: 0"><strong>Bạn sẽ học:</strong> nói trong tình huống thật, nhại theo người bản xứ, nghe và chép lại.</p>
+<p style="margin: 6px 0 0; align-self: flex-start; background: #CBD7E4; border-radius: 12px; padding: 10px 16px; font-weight: 700">Thứ 7 và Chủ nhật, từ 7:00 đến 8:30 sáng</p></article>
+</div>
+<p style="margin: 40px 0 0">Mới bắt đầu lại từ đầu? <a href="lo-trinh-mat-goc.html" style="display: inline-block; padding: 8px 0; color: #1B2A49; font-size: 18px; font-weight: 700; text-underline-offset: 7px; text-decoration-color: #C9A24B; text-decoration-thickness: 3px">Xem lộ trình 13 tuần cho người mất gốc</a></p>
+</div>
+</section>
 <section style="max-width: 1080px; margin: 0 auto; padding: 20px 20px 96px; box-sizing: border-box; display: flex; justify-content: center; align-items: center; gap: 18px">
 <svg aria-hidden="true" viewBox="0 0 150 230" style="flex: 1 1 0; min-width: 0; max-width: 150px; height: auto"><path d="M96 8C40 18 10 60 26 92c14 28 58 22 54-4-3-22-42-20-50 12-8 34 6 70 48 84 18 6 36 6 56 2M116 168l20 17-18 19" fill="none" stroke="#1B2A49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <div style="flex: 0 1 620px; min-width: 0; box-sizing: border-box; border: 3px dashed #C9A24B; border-radius: 26px; padding: 34px clamp(18px, 4vw, 44px) 38px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
@@ -92,56 +127,14 @@ html{scroll-behavior:smooth}
 <svg aria-hidden="true" viewBox="0 0 150 230" style="flex: 1 1 0; min-width: 0; max-width: 150px; height: auto; transform: scaleX(-1)"><path d="M96 8C40 18 10 60 26 92c14 28 58 22 54-4-3-22-42-20-50 12-8 34 6 70 48 84 18 6 36 6 56 2M116 168l20 17-18 19" fill="none" stroke="#1B2A49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </section>
 
-<section style="background: #C9A24B; border-radius: 48px 48px 0 0">
-<div style="max-width: 1240px; margin: 0 auto; padding: 56px 20px 72px; box-sizing: border-box">
-<h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; line-height: 1.18; letter-spacing: -0.01em; text-wrap: balance; font-size: clamp(34px, 4.4vw, 54px); text-align: center">Mình bắt đầu từ đâu?</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 58px 18px; padding-top: 66px">
-<article style="position: relative; background: #FBF8F1; border-radius: 0 26px 26px 26px; padding: 26px 22px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
-<span style="position: absolute; left: 0; top: -33px; height: 34px; box-sizing: border-box; background: #FBF8F1; border-radius: 12px 12px 0 0; padding: 6px 18px; font-size: 15px; font-weight: 700">Học</span>
-<svg aria-hidden="true" viewBox="0 0 114 114" width="112" height="112" style=""><path d="M12 50C8 26 30 6 56 8s50 12 50 42-16 56-50 56S16 78 12 50z" fill="#EFE1B8"/><path d="M30 34c14-5 40-5 52 1 7 5 7 26 0 32-8 5-24 5-31 4L36 83l2-14c-7-1-12-4-13-10-2-9-1-20 5-25z" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M39 48c10-2 24-1 33 0M40 58c7-1 14-1 20 0" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<h3 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-size: 30px; line-height: 1.2; font-weight: 600; text-wrap: balance">Học giao tiếp với Thảo</h3>
-<p style="margin: 0 0 8px; font-size: 16px; text-wrap: balance">2 khoá 3 tháng, cho người mất gốc và người đi làm</p>
-<div style="margin-top: auto"><a href="khoa-hoc.html" style="display: inline-block; background: #EFE1B8; color: #1B2A49; border: 2px solid #1B2A49; border-radius: 99px; padding: 11px 26px; font-weight: 700; text-decoration: none">Xem khoá học</a></div>
-</article>
-<article style="position: relative; background: #FBF8F1; border-radius: 0 26px 26px 26px; padding: 26px 22px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
-<span style="position: absolute; left: 0; top: -33px; height: 34px; box-sizing: border-box; background: #FBF8F1; border-radius: 12px 12px 0 0; padding: 6px 18px; font-size: 15px; font-weight: 700">Tặng</span>
-<svg aria-hidden="true" viewBox="0 0 114 114" width="112" height="112" style=""><path d="M12 50C8 26 30 6 56 8s50 12 50 42-16 56-50 56S16 78 12 50z" fill="#CBD7E4"/><path d="M30 52h54v32c-18 3-37 3-54 0z" fill="#FFFDF7" stroke="#1B2A49" stroke-width="3.4" stroke-linejoin="round"/><path d="M26 41c20-2 42-2 62 0v12c-20 2-42 2-62 0zM57 40v46M57 40c-6-14-22-14-19-4 2 5 11 5 19 4zM57 40c6-14 22-14 19-4-2 5-11 5-19 4z" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<h3 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-size: 30px; line-height: 1.2; font-weight: 600; text-wrap: balance">Lấy tài liệu miễn phí</h3>
-<p style="margin: 0 0 8px; font-size: 16px; text-wrap: balance">Mở ra là học được liền</p>
-<div style="margin-top: auto"><a href="tai-lieu.html" style="display: inline-block; background: #CBD7E4; color: #1B2A49; border: 2px solid #1B2A49; border-radius: 99px; padding: 11px 26px; font-weight: 700; text-decoration: none">Nhận tài liệu</a></div>
-</article>
-<article style="position: relative; background: #FBF8F1; border-radius: 0 26px 26px 26px; padding: 26px 22px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
-<span style="position: absolute; left: 0; top: -33px; height: 34px; box-sizing: border-box; background: #FBF8F1; border-radius: 12px 12px 0 0; padding: 6px 18px; font-size: 15px; font-weight: 700">Đồ</span>
-<svg aria-hidden="true" viewBox="0 0 114 114" width="112" height="112" style=""><path d="M12 50C8 26 30 6 56 8s50 12 50 42-16 56-50 56S16 78 12 50z" fill="#EFE1B8"/><path d="M32 46h42l-4 36c-10 4-24 4-34 0z" fill="#FFFDF7" stroke="#1B2A49" stroke-width="3.4" stroke-linejoin="round"/><path d="M74 54c14-4 16 16-2 18M43 46l-5-20M52 46l1-24M61 46l7-19M38 58h31" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<h3 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-size: 30px; line-height: 1.2; font-weight: 600; text-wrap: balance">Sách và đồ Thảo dùng</h3>
-<p style="margin: 0 0 8px; font-size: 16px; text-wrap: balance">Bạn nào cần thì hỏi chỗ mua</p>
-<div style="margin-top: auto"><a href="do-dung.html" style="display: inline-block; background: #EFE1B8; color: #1B2A49; border: 2px solid #1B2A49; border-radius: 99px; padding: 11px 26px; font-weight: 700; text-decoration: none">Xem đồ</a></div>
-</article>
-<article style="position: relative; background: #FBF8F1; border-radius: 0 26px 26px 26px; padding: 26px 22px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px">
-<span style="position: absolute; left: 0; top: -33px; height: 34px; box-sizing: border-box; background: #FBF8F1; border-radius: 12px 12px 0 0; padding: 6px 18px; font-size: 15px; font-weight: 700">Hồ sơ</span>
-<svg aria-hidden="true" viewBox="0 0 114 114" width="112" height="112" style=""><path d="M12 50C8 26 30 6 56 8s50 12 50 42-16 56-50 56S16 78 12 50z" fill="#CBD7E4"/><path d="M57 32L20 48l37 17 37-17z" fill="#FFFDF7" stroke="#1B2A49" stroke-width="3.4" stroke-linejoin="round"/><path d="M36 56v18c10 10 32 10 42 0V56M90 50v22M90 72c-5 6-4 10-3 12h7c1-3 0-8-4-12z" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<h3 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-size: 30px; line-height: 1.2; font-weight: 600; text-wrap: balance">Thảo là ai?</h3>
-<p style="margin: 0 0 8px; font-size: 16px; text-wrap: balance">Bằng cấp, kinh nghiệm và việc học hiện tại</p>
-<div style="margin-top: auto"><a href="ho-so.html" style="display: inline-block; background: #CBD7E4; color: #1B2A49; border: 2px solid #1B2A49; border-radius: 99px; padding: 11px 26px; font-weight: 700; text-decoration: none">Đọc hồ sơ</a></div>
-</article>
-</div>
-</div>
-</section>
+<section id="hoc-vien" style="background: #CBD7E4">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) 24px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 40px; padding-bottom: clamp(30px, 4vw, 48px)">
+<div style="flex: 1 1 520px; min-width: 0"><h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(50px, 7.6vw, 98px); line-height: 1.12; color: #1B2A49">Học viên</h2>
+<p style="margin: 14px 0 0; max-width: 560px; font-size: 19px; color: #1B2A49">“Chị ơi, em có điểm rồi.” Đây là tin nhắn thật của các bạn học TOEIC với mình, gửi sau khi thi xong. Mình giấu tên để giữ riêng tư.</p></div>
 
-<section id="doi-thuong" style="max-width: 1160px; margin: 0 auto; padding: 80px 24px 20px; box-sizing: border-box">
-<h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; line-height: 1.18; letter-spacing: -0.01em; text-wrap: balance; font-size: clamp(32px, 4.2vw, 50px); text-align: center">Ngoài giờ dạy, mình ở đây nè</h2>
-<p style="margin: 14px auto 0; max-width: 560px; text-align: center">Vài tấm hình mình chụp ở Bảo Lộc. Đi chơi xong về dạy tiếp.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 28px 24px; padding-top: 42px">
-<figure style="min-width: 0; margin: 0; box-sizing: border-box; padding: 10px 10px 8px; background: #FFFDF7; box-shadow: 0 4px 16px rgba(27,42,73,.22); transform: rotate(-2deg)"><img loading="lazy" src="images/ngam-may.jpg" alt="Thảo đứng trên sàn gỗ ngắm mây lúc mặt trời thấp" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; "><figcaption style="padding: 10px 2px 4px; text-align: center; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 15px; line-height: 1.9">Ngắm mây</figcaption></figure>
-<figure style="min-width: 0; margin: 0; box-sizing: border-box; padding: 10px 10px 8px; background: #FFFDF7; box-shadow: 0 4px 16px rgba(27,42,73,.22); transform: rotate(2deg)"><img loading="lazy" src="images/dao-pho.jpg" alt="Thảo cười, đi bộ trên con dốc cạnh tường đá" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; "><figcaption style="padding: 10px 2px 4px; text-align: center; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 15px; line-height: 1.9">Đi dạo phố</figcaption></figure>
-<figure style="min-width: 0; margin: 0; box-sizing: border-box; padding: 10px 10px 8px; background: #FFFDF7; box-shadow: 0 4px 16px rgba(27,42,73,.22); transform: rotate(-1.5deg)"><img loading="lazy" src="images/vuon-thong.jpg" alt="Thảo ngồi trên gốc cây giữa vườn thông" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; "><figcaption style="padding: 10px 2px 4px; text-align: center; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 15px; line-height: 1.9">Trốn vào vườn thông</figcaption></figure>
-<figure style="min-width: 0; margin: 0; box-sizing: border-box; padding: 10px 10px 8px; background: #FFFDF7; box-shadow: 0 4px 16px rgba(27,42,73,.22); transform: rotate(2.5deg)"><img loading="lazy" src="images/don-noel.jpg" alt="Thảo ngồi ghế da bên cây thông Noel" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; "><figcaption style="padding: 10px 2px 4px; text-align: center; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 15px; line-height: 1.9">Đón Noel sớm</figcaption></figure>
 </div>
-</section>
-<section id="feedback" style="max-width: 1160px; margin: 0 auto; padding: 80px 24px 88px; box-sizing: border-box">
-<h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; line-height: 1.18; letter-spacing: -0.01em; text-wrap: balance; font-size: clamp(32px, 4.2vw, 50px); text-align: center">“Chị ơi, em có điểm rồi”</h2>
-<p style="margin: 14px auto 0; max-width: 560px; text-align: center">Tin nhắn thật của các bạn học TOEIC với mình, gửi sau khi thi xong. Mình giấu tên để giữ riêng tư cho các bạn.</p>
-<ul style="list-style: none; margin: 0; padding: 38px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px">
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px">
 <li style="display: flex; flex-direction: column; gap: 8px; box-sizing: border-box; padding: 20px 22px 24px; background: #FFFDF7; border: 1px solid #C3C8D1; border-radius: 22px"><p style="margin: 0 0 6px; display: flex; align-items: baseline; gap: 10px"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-size: 50px; line-height: 1.1; font-weight: 700">875</span><span style="font-weight: 700">TOEIC LR</span></p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">mới xong chị thảo</p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">lis 475</p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">read 400</p></li>
 <li style="display: flex; flex-direction: column; gap: 8px; box-sizing: border-box; padding: 20px 22px 24px; background: #FFFDF7; border: 1px solid #C3C8D1; border-radius: 22px"><p style="margin: 0 0 6px; display: flex; align-items: baseline; gap: 10px"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-size: 50px; line-height: 1.1; font-weight: 700">695</span><span style="font-weight: 700">TOEIC LR</span></p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">Dạ em thi cũng tốt á chị</p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">Em đc 695</p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">Chòi oi xíu nữa là 700 òi</p></li>
 <li style="display: flex; flex-direction: column; gap: 8px; box-sizing: border-box; padding: 20px 22px 24px; background: #FFFDF7; border: 1px solid #C3C8D1; border-radius: 22px"><p style="margin: 0 0 6px; display: flex; align-items: baseline; gap: 10px"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-size: 50px; line-height: 1.1; font-weight: 700">675</span><span style="font-weight: 700">TOEIC LR</span></p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">Chị oiii</p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">Em có đỉm gòi nèee</p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">Em đc 675 đỉmm</p></li>
@@ -149,25 +142,90 @@ html{scroll-behavior:smooth}
 <li style="display: flex; flex-direction: column; gap: 8px; box-sizing: border-box; padding: 20px 22px 24px; background: #FFFDF7; border: 1px solid #C3C8D1; border-radius: 22px"><p style="margin: 0 0 6px; display: flex; align-items: baseline; gap: 10px"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-size: 50px; line-height: 1.1; font-weight: 700">620</span><span style="font-weight: 700">TOEIC LR</span></p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">Chị ơi, em mới thi xong ạ, em được 620 điểm ạ</p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 4px 18px; background: #EFE1B8; align-self: flex-end">Nỗ lực được đền đáp rùi, sướng quá</p></li>
 <li style="display: flex; flex-direction: column; gap: 8px; box-sizing: border-box; padding: 20px 22px 24px; background: #FFFDF7; border: 1px solid #C3C8D1; border-radius: 22px"><p style="margin: 0 0 6px; display: flex; align-items: baseline; gap: 10px"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-size: 50px; line-height: 1.1; font-weight: 700">540</span><span style="font-weight: 700">TOEIC LR</span></p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 18px 4px; background: #CBD7E4; align-self: flex-start">Em đc 540 chị ơi ;)))</p><p style="margin: 0; max-width: 88%; box-sizing: border-box; padding: 10px 16px; border-radius: 18px 18px 4px 18px; background: #EFE1B8; align-self: flex-end">Quá đã tối nay xả được rồi</p></li>
 </ul>
+</div>
 </section>
-<section id="ket-noi" style="background: #CBD7E4">
-<div style="max-width: 1120px; margin: 0 auto; padding: 68px 24px 76px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
-<p style="margin: 0; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 20px; line-height: 2">Kết nối với mình nha</p>
-<h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; line-height: 1.18; letter-spacing: -0.01em; text-wrap: balance; font-size: clamp(32px, 4.2vw, 50px); text-align: center">Mình hay chia sẻ mẹo học tiếng Anh</h2>
-<p style="margin: 0; max-width: 560px">Mình cũng đang đi học lại, học được gì hay thì kể cho bạn. Ghé kênh nào tiện nhất rồi nhắn mình một câu.</p>
-<div style="width: 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px; padding-top: 22px">
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px; box-sizing: border-box; padding: 26px 26px 28px; background: #FFFDF7; border-radius: 22px; text-align: left"><h3 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-size: 31px; line-height: 1.2; font-weight: 600">TikTok</h3><p style="margin: 0; flex: 1">Mẹo học tiếng Anh ngắn gọn, xem xong tập theo được liền.</p><a target="_blank" rel="noopener" href="https://www.tiktok.com/@cathuongngay" style="margin-top: 8px; background: #EFE1B8; color: #1B2A49; border: 2px solid #1B2A49; border-radius: 99px; padding: 10px 24px; font-weight: 700; text-decoration: none">Xem mẹo học</a></div>
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px; box-sizing: border-box; padding: 26px 26px 28px; background: #FFFDF7; border-radius: 22px; text-align: left"><h3 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-size: 31px; line-height: 1.2; font-weight: 600">Threads</h3><p style="margin: 0; flex: 1">Chuyện đi dạy, chuyện đi học lại. Bạn hỏi gì cứ nhắn ở đây.</p><a target="_blank" rel="noopener" href="https://www.threads.net/@cathuongngay" style="margin-top: 8px; background: #CBD7E4; color: #1B2A49; border: 2px solid #1B2A49; border-radius: 99px; padding: 10px 24px; font-weight: 700; text-decoration: none">Nói chuyện với mình</a></div>
-<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px; box-sizing: border-box; padding: 26px 26px 28px; background: #FFFDF7; border-radius: 22px; text-align: left"><h3 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-size: 31px; line-height: 1.2; font-weight: 600">Facebook</h3><p style="margin: 0; flex: 1">Đời thường của mình, sách và đồ học mình đang dùng.</p><a target="_blank" rel="noopener" href="https://www.facebook.com/cathuongngay" style="margin-top: 8px; background: #EFE1B8; color: #1B2A49; border: 2px solid #1B2A49; border-radius: 99px; padding: 10px 24px; font-weight: 700; text-decoration: none">Kết bạn</a></div>
+<section id="tai-lieu">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) 24px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 40px; padding-bottom: clamp(30px, 4vw, 48px)">
+<div style="flex: 1 1 520px; min-width: 0"><h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(50px, 7.6vw, 98px); line-height: 1.12; color: #1B2A49">Tài liệu</h2>
+<p style="margin: 14px 0 0; max-width: 560px; font-size: 19px; color: #1B2A49">Miễn phí, bấm vào là học được liền.</p></div>
+<a href="tai-lieu.html" style="display: inline-block; padding: 8px 0; color: #1B2A49; font-size: 18px; font-weight: 700; text-underline-offset: 7px; text-decoration-color: #C9A24B; text-decoration-thickness: 3px">Xem trang tài liệu</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 40px 32px">
+<a href="30-cau-phan-xa.html" style="display: flex; flex-direction: column; gap: 8px; text-decoration: none"><img loading="lazy" src="images/30-cau.jpg" alt="Thảo lấy hai tay che miệng cười trong công viên" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 25%; border-radius: 22px"><span style="margin-top: 10px; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: 31px; line-height: 1.2">30 câu phản xạ hằng ngày</span><span>Nhìn câu Việt, bật ra câu Anh.</span><span style="font-weight: 700; text-decoration: underline; text-decoration-color: #C9A24B; text-decoration-thickness: 3px; text-underline-offset: 6px">Mở ra học</span></a>
+<a href="7-ngay-nghe-noi.html" style="display: flex; flex-direction: column; gap: 8px; text-decoration: none"><img loading="lazy" src="images/7-ngay.jpg" alt="Thảo nháy mắt bên micro" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 25%; border-radius: 22px"><span style="margin-top: 10px; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: 31px; line-height: 1.2">7 ngày tập nghe và nói</span><span>Mỗi ngày 15 phút, chỉ cần một video ngắn.</span><span style="font-weight: 700; text-decoration: underline; text-decoration-color: #C9A24B; text-decoration-thickness: 3px; text-underline-offset: 6px">Mở ra học</span></a>
+<a href="gioi-thieu-ban-than.html" style="display: flex; flex-direction: column; gap: 8px; text-decoration: none"><img loading="lazy" src="images/gioi-thieu.jpg" alt="Thảo vẫy hai tay chào" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 25%; border-radius: 22px"><span style="margin-top: 10px; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: 31px; line-height: 1.2">Giới thiệu bản thân trong 1 phút</span><span>Điền thông tin, có liền bài nói.</span><span style="font-weight: 700; text-decoration: underline; text-decoration-color: #C9A24B; text-decoration-thickness: 3px; text-underline-offset: 6px">Mở ra học</span></a>
 </div>
 </div>
 </section>
-<section id="lien-he" style="max-width: 900px; margin: 0 auto; padding: 72px 24px 80px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px">
-<svg aria-hidden="true" viewBox="0 0 114 114" width="120" height="120" style=""><path d="M12 50C8 26 30 6 56 8s50 12 50 42-16 56-50 56S16 78 12 50z" fill="#EFE1B8"/><path d="M22 38c22-2 48-2 70 0v40c-22 3-48 3-70 0z" fill="#FFFDF7" stroke="#1B2A49" stroke-width="3.4" stroke-linejoin="round"/><path d="M23 40l34 24 34-24M24 76l22-20M90 76L68 56" fill="none" stroke="#1B2A49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<p style="margin: 0; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 20px; line-height: 2">Nhắn Thảo một câu nha</p>
-<h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; line-height: 1.18; letter-spacing: -0.01em; text-wrap: balance; font-size: clamp(32px, 4.2vw, 50px)">Bạn đang học tới đâu, muốn dùng tiếng Anh để làm gì?</h2>
-<div style="padding-top: 10px"><a target="_blank" rel="noopener" href="https://www.threads.net/@cathuongngay" style="display: inline-block; background: #1B2A49; color: #FBF8F1; border-radius: 99px; padding: 14px 32px; font-size: 19px; font-weight: 700; text-decoration: none">Nhắn Thảo trên Threads</a></div>
-<p style="margin: 0">Hoặc nhắn qua TikTok: <a target="_blank" rel="noopener" href="https://www.tiktok.com/@cathuongngay" style="font-weight: 700; text-underline-offset: 5px">@cathuongngay</a></p>
+<section id="do-dung" style="background: #EFE1B8">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) 24px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 40px; padding-bottom: clamp(30px, 4vw, 48px)">
+<div style="flex: 1 1 520px; min-width: 0"><h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(50px, 7.6vw, 98px); line-height: 1.12; color: #1B2A49">Đồ dùng</h2>
+<p style="margin: 14px 0 0; max-width: 560px; font-size: 19px; color: #1B2A49">Sách và đồ mình dùng mỗi ngày để dạy và học.</p></div>
+<a href="do-dung.html" style="display: inline-block; padding: 8px 0; color: #1B2A49; font-size: 18px; font-weight: 700; text-underline-offset: 7px; text-decoration-color: #C9A24B; text-decoration-thickness: 3px">Xem hết sách và đồ</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 28px 24px">
+<figure style="margin: 0; min-width: 0"><img loading="lazy" src="images/micro.jpg" alt="Micro để bàn của Thảo" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 22px"><figcaption style="padding-top: 12px; font-weight: 700">Micro Shure</figcaption></figure>
+<figure style="margin: 0; min-width: 0"><img loading="lazy" src="images/may-tinh-bang.jpg" alt="Máy tính bảng và bút trên bàn học của Thảo" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 22px"><figcaption style="padding-top: 12px; font-weight: 700">Máy tính bảng kèm bút</figcaption></figure>
+<figure style="margin: 0; min-width: 0"><img loading="lazy" src="images/ban-phim.jpg" alt="Bàn phím không dây trên bàn làm việc của Thảo" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 22px"><figcaption style="padding-top: 12px; font-weight: 700">Bàn phím không dây</figcaption></figure>
+<figure style="margin: 0; min-width: 0"><img loading="lazy" src="images/so-tui.jpg" alt="Sổ, túi đựng đồ và ly nước trên bàn cà phê" style="display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 22px"><figcaption style="padding-top: 12px; font-weight: 700">Sổ và túi đựng đồ học</figcaption></figure>
+</div>
+</div>
+</section>
+<section id="hanh-trinh">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) 24px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 40px; padding-bottom: clamp(30px, 4vw, 48px)">
+<div style="flex: 1 1 520px; min-width: 0"><h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(50px, 7.6vw, 98px); line-height: 1.12; color: #1B2A49">Hành trình</h2>
+<p style="margin: 14px 0 0; max-width: 560px; font-size: 19px; color: #1B2A49">Mình không giỏi sẵn. Điểm TOEIC của mình đi từ 695, 725, 850 rồi mới tới 905.</p></div>
+<a href="hanh-trinh.html" style="display: inline-block; padding: 8px 0; color: #1B2A49; font-size: 18px; font-weight: 700; text-underline-offset: 7px; text-decoration-color: #C9A24B; text-decoration-thickness: 3px">Đọc cả hành trình</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: stretch">
+<img src="images/hanh-trinh.jpg" alt="Thảo đội nón trắng, mặc sơ mi xanh nhạt, nhìn ra khu vườn" style="display: block; flex: 1 1 380px; min-width: 0; width: 100%; min-height: 340px; max-height: 480px; object-fit: cover; object-position: 50% 40%; border-radius: 22px">
+<ol style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; border-bottom: 1px solid #1B2A49">
+<li style="display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 8px 18px; padding: 16px 0; border-top: 1px solid #1B2A49"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: 28px; line-height: 1.2">2019–2022</span><span><strong style="display: block">Làm trợ giảng giao tiếp</strong>Giúp các bạn tự tin nói chuyện với người nước ngoài.</span></li>
+<li style="display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 8px 18px; padding: 16px 0; border-top: 1px solid #1B2A49"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: 28px; line-height: 1.2">2023</span><span><strong style="display: block">Tốt nghiệp cử nhân Kinh tế</strong>Đại học Tài chính – Marketing.</span></li>
+<li style="display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 8px 18px; padding: 16px 0; border-top: 1px solid #1B2A49"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: 28px; line-height: 1.2">2024</span><span><strong style="display: block">Bắt đầu dạy TOEIC</strong>Tới nay đã dạy hơn 500 học viên.</span></li>
+<li style="display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 8px 18px; padding: 16px 0; border-top: 1px solid #1B2A49"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: 28px; line-height: 1.2">Bây giờ</span><span><strong style="display: block">Học văn bằng 2 Ngôn ngữ Anh</strong>Ban ngày đi học, buổi tối đi dạy.</span></li>
+<li style="display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 8px 18px; padding: 16px 0; border-top: 1px solid #1B2A49"><span style="font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: 28px; line-height: 1.2">Sắp tới</span><span><strong style="display: block">Thạc sĩ TESOL</strong>Theo hướng nghiên cứu.</span></li>
+</ol>
+</div>
+</div>
+</section>
+<section id="doi-thuong" style="background: #1B2A49">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) 24px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 40px; padding-bottom: clamp(30px, 4vw, 48px)">
+<div style="flex: 1 1 520px; min-width: 0"><h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(50px, 7.6vw, 98px); line-height: 1.12; color: #FBF8F1">Đời thường</h2>
+<p style="margin: 14px 0 0; max-width: 560px; font-size: 19px; color: #FBF8F1">Vài tấm hình mình chụp ở Bảo Lộc. Đi chơi xong về dạy tiếp.</p></div>
+
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 28px 24px">
+<figure style="min-width: 0; margin: 0; box-sizing: border-box; padding: 10px 10px 8px; background: #FFFDF7; box-shadow: 0 4px 16px rgba(27,42,73,.22); transform: rotate(-2deg)"><img loading="lazy" src="images/ngam-may.jpg" alt="Thảo đứng trên sàn gỗ ngắm mây lúc mặt trời thấp" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; "><figcaption style="padding: 10px 2px 4px; text-align: center; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 15px; line-height: 1.9">Ngắm mây</figcaption></figure>
+<figure style="min-width: 0; margin: 0; box-sizing: border-box; padding: 10px 10px 8px; background: #FFFDF7; box-shadow: 0 4px 16px rgba(27,42,73,.22); transform: rotate(2deg)"><img loading="lazy" src="images/dao-pho.jpg" alt="Thảo cười, đi bộ trên con dốc cạnh tường đá" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; "><figcaption style="padding: 10px 2px 4px; text-align: center; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 15px; line-height: 1.9">Đi dạo phố</figcaption></figure>
+<figure style="min-width: 0; margin: 0; box-sizing: border-box; padding: 10px 10px 8px; background: #FFFDF7; box-shadow: 0 4px 16px rgba(27,42,73,.22); transform: rotate(-1.5deg)"><img loading="lazy" src="images/vuon-thong.jpg" alt="Thảo ngồi trên gốc cây giữa vườn thông" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; "><figcaption style="padding: 10px 2px 4px; text-align: center; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 15px; line-height: 1.9">Trốn vào vườn thông</figcaption></figure>
+<figure style="min-width: 0; margin: 0; box-sizing: border-box; padding: 10px 10px 8px; background: #FFFDF7; box-shadow: 0 4px 16px rgba(27,42,73,.22); transform: rotate(2.5deg)"><img loading="lazy" src="images/don-noel.jpg" alt="Thảo ngồi ghế da bên cây thông Noel" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; "><figcaption style="padding: 10px 2px 4px; text-align: center; font-family: 'Playwrite VN', 'Segoe Script', cursive; font-size: 15px; line-height: 1.9">Đón Noel sớm</figcaption></figure>
+</div>
+</div>
+</section>
+<section id="lien-he" style="background: #FFFDF7">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) 24px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 40px; padding-bottom: clamp(30px, 4vw, 48px)">
+<div style="flex: 1 1 520px; min-width: 0"><h2 style="margin: 0; font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; letter-spacing: -0.01em; font-size: clamp(50px, 7.6vw, 98px); line-height: 1.12; color: #1B2A49">Liên hệ</h2>
+<p style="margin: 14px 0 0; max-width: 560px; font-size: 19px; color: #1B2A49">Mình hay chia sẻ mẹo học tiếng Anh. Ghé kênh nào tiện nhất rồi kể mình nghe: bạn đang học tới đâu, muốn dùng tiếng Anh để làm gì?</p></div>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 44px 72px; align-items: center">
+<div style="flex: 1 1 480px; min-width: 0">
+<ul style="margin: 0 0 30px; padding: 0; list-style: none; border-bottom: 1px solid #1B2A49">
+<li style="display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 20px; padding: 16px 0; border-top: 1px solid #1B2A49"><span><strong style="display: block; font-size: 20px">TikTok</strong>Mẹo học ngắn gọn, xem xong tập theo được liền.</span><a target="_blank" rel="noopener" href="https://www.tiktok.com/@cathuongngay" style="padding: 8px 0; font-weight: 700; text-underline-offset: 6px">Xem mẹo học</a></li>
+<li style="display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 20px; padding: 16px 0; border-top: 1px solid #1B2A49"><span><strong style="display: block; font-size: 20px">Threads</strong>Chuyện đi dạy, chuyện đi học lại.</span><a target="_blank" rel="noopener" href="https://www.threads.net/@cathuongngay" style="padding: 8px 0; font-weight: 700; text-underline-offset: 6px">Nói chuyện</a></li>
+<li style="display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 20px; padding: 16px 0; border-top: 1px solid #1B2A49"><span><strong style="display: block; font-size: 20px">Facebook</strong>Đời thường, sách và đồ học mình đang dùng.</span><a target="_blank" rel="noopener" href="https://www.facebook.com/cathuongngay" style="padding: 8px 0; font-weight: 700; text-underline-offset: 6px">Kết bạn</a></li>
+</ul>
+<a target="_blank" rel="noopener" href="https://www.threads.net/@cathuongngay" style="display: inline-block; background: #1B2A49; color: #FBF8F1; border-radius: 99px; padding: 14px 32px; font-size: 19px; font-weight: 700; text-decoration: none">Nhắn Thảo để đăng ký học</a>
+</div>
+<div class="qr" style="flex: 0 1 270px; min-width: 0; text-align: center"><img loading="lazy" src="images/qr-link-bio.png" alt="Mã QR mở trang link của Thảo trên điện thoại" style="display: block; width: 100%; box-sizing: border-box; border: 2px solid #1B2A49; border-radius: 22px"><p style="margin: 14px 0 0; font-weight: 700">Quét để mở trên điện thoại</p></div>
+</div>
+</div>
 </section>
 </main>
 

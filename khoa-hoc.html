@@ -21,6 +21,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #1B2A49;outline-offset:3p
 @keyframes chay{to{transform:translateX(-50%)}}
 @media (max-width:760px){.menu{order:3;width:100%;justify-content:space-between}}
 @media (prefers-reduced-motion:reduce){.chay{animation:none!important}}
+.dau{position:sticky;top:0;z-index:20}section[id]{scroll-margin-top:84px}
+@media (max-width:760px){.dau{position:static}section[id]{scroll-margin-top:0}.qr{display:none}}
 [hidden]{display:none!important}
 img{max-width:100%}
 html{scroll-behavior:smooth}
@@ -30,7 +32,7 @@ html{scroll-behavior:smooth}
 <body>
 <div style="font-family: Roboto, Arial, sans-serif; color: #1B2A49; background: #FBF8F1; font-size: 17px; line-height: 1.55; overflow-x: clip">
 
-<header style="background: #FFFDF7; border-bottom: 1px solid #1B2A49">
+<header class="dau" style="background: #FFFDF7; border-bottom: 1px solid #1B2A49">
 <div style="max-width: 1240px; margin: 0 auto; padding: 14px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 36px">
 <a href="index.html" style="margin-right: auto; text-decoration: none; display: flex; flex-direction: column">
 <span style="font-family: 'Noto Serif Display', Georgia, serif; font-stretch: 75%; font-weight: 600; font-size: 31px; line-height: 1.2; letter-spacing: -0.01em">Ngọc Thảo</span>
